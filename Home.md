@@ -18,7 +18,7 @@ Currently (initially) we have three primary tasks:
 | Model generation     | RMG           |                     |                     |                     |
 | Auto ab-initio calcs |               |                     |                     |                     |
 | High level routines  | T3            |                     |                     |                     |
-
+| Automatic Mechanism Analysis| RMS    | Matt Johnson, Hao-Wei Pang|               |                     |
 
 ## Suggested guidelines:
 
