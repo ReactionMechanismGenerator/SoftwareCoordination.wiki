@@ -16,8 +16,7 @@ Currently (initially) we have three primary tasks:
 | Topic                | Repository(ies) | Green Group Liaison | West Group Liaison  |  Dana Group Liaison |
 | :------------------- | :-----------: | :-----------------: | :-----------------: | ------------------: |
 | Model generation     | RMG           |                     |                     |                     |
-| Conformer generation | RDMC, ACS     | Xiaorui Dong, Oscar Wu |                    |
-|
+| Conformer generation | RDMC, ACS     | Xiaorui Dong, Oscar Wu |                    |             |
 | Auto ab-initio calcs |               |                     |                     |                     |
 | High level routines  | T3            |                     |                     |                     |
 | Automatic Mechanism Analysis| RMS    | Matt Johnson, Hao-Wei Pang|               |                     |
