@@ -13,14 +13,14 @@ Currently (initially) we have three primary tasks:
 
 ## Repos (and repo clusters):
 
-| Topic                        | Repository(ies) | Green Group Liaison      | West Group Liaison  |  Dana Group Liaison |
-| :--------------------------- | :-----------: | :------------------------: | :-----------------: | ------------------: |
-| Model generation             | RMG           |                            |                     |                     |
-| Conformer generation         | RDMC, ACS     | Xiaorui Dong, Oscar Wu     |                     |                     |
-| Auto ab-initio calcs         | ARC           |                            |                     | Alon GD             |
-| High level routines          | T3            |                            |                     | Alon GD             |
-| Automatic Mechanism Analysis | RMS           | Matt Johnson, Hao-Wei Pang |                     |                     |
-| Statmech                     | Arkane        |                            |                     |                     |
+| Topic                        | Repository(ies) | Green Group Liaison      | West Group Liaison  |  Dana Group Liaison  |
+| :--------------------------- | :------------- | :------------------------- | :------------------ | :------------------- |
+| Model generation             | RMG            |                            |                     | Alon GD              |
+| Conformer generation         | RDMC, ACS, ARC | Xiaorui Dong, Oscar Wu     |                     | Alon GD              |
+| Auto ab-initio calcs         | ARC            |                            |                     | Kfir Kaplan, Alon GD |
+| High level routines          | T3             |                            |                     | Alon GD              |
+| Automatic Mechanism Analysis | RMS            | Matt Johnson, Hao-Wei Pang |                     |                      |
+| Statmech                     | Arkane         |                            |                     | Alon GD              |
 
 ## Suggested guidelines:
 
