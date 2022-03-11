@@ -13,14 +13,14 @@ Currently (initially) we have three primary tasks:
 
 ## Repos (and repo clusters):
 
-| Topic                        | Repository(ies) | Green Group Liaison        | West Group Liaison  |  Dana Group Liaison  |
-| :--------------------------- | :-------------- | :------------------------- | :------------------ | :------------------- |
-| Model generation             | RMG             |                            |                     | Alon GD              |
-| Conformer generation         | RDMC, ACS, ARC  | Xiaorui Dong, Oscar Wu     |                     | Alon GD              |
-| Auto ab-initio calcs         | ARC             | Kevin Spiekermann          |                     | Kfir Kaplan          |
-| High level routines          | T3              | Kevin Spiekermann          |                     | Alon GD              |
-| Automatic Mechanism Analysis | RMS             | Matt Johnson, Hao-Wei Pang |                     |                      |
-| Statmech                     | Arkane          |                            |                     | Alon GD              |
+| Topic                        | Repository(ies)         | Green Group Liaison        | West Group Liaison  |  Dana Group Liaison  |
+| :--------------------------- | :---------------------- | :------------------------- | :------------------ | :------------------- |
+| Model generation             | RMG                     |                            |                     | Alon GD              |
+| Conformer generation         | RDMC, ACS, ARC, AutoTST | Xiaorui Dong, Oscar Wu     | Sevy Harris         | Alon GD              |
+| Auto ab-initio calcs         | ARC, AutoTST            | Kevin Spiekermann          | Sevy Harris         | Kfir Kaplan          |
+| High level routines          | T3                      | Kevin Spiekermann          |                     | Alon GD              |
+| Automatic Mechanism Analysis | RMS                     | Matt Johnson, Hao-Wei Pang |                     |                      |
+| Statmech                     | Arkane                  |                            | Sevy Harris         | Alon GD              |
 
 ## Suggested guidelines:
 
