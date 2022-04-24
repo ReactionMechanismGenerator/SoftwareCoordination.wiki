@@ -28,6 +28,6 @@ Currently (initially) we have three primary tasks:
 - Liaisons should be involved in discussions of major development efforts (architecture and major new features)
 - Liaisons should be in continual informal communication, and formally meet once every 6 months to discuss the well-being of the repos under the relevant topic, including major modification suggestions and development strategy
 - All Liaisons and PIs should meet at least once a year (mid March?) to discuss new repositories and suggestions, and sketch high-level strategy. Additional community members are invited to participate.
-- We strive to work openly to make sure we're working on the right thing, doing it correctly, and it hasn't been done before. It is OK for individuals or groups to develop new repositories as they see fit, and to choose whether they'd like to work on them as a single group or in collaboration.
+- We strive to work openly to make sure we're working on the right thing, doing it correctly, and it hasn't been done before.
 
 
